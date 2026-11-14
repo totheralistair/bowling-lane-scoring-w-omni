@@ -12,7 +12,7 @@ A summary of how each decision behind the goal document was made: who decided, w
 ## Status
 
 - **Goal document:** `docs/goal/bowling-lane-scoring-goal.md` (not drafted; drafting is phase 3)
-- **Phase:** 2, Stress-test (phase 1 closed 2026-11-12)
+- **Phase:** 2, Stress-test (phase 1 closed 2026-11-12). From 2026-11-14 the work runs as Phases A, B, C…, each with its own Goal document; Phase A's use case is `docs/goal/use-case-phase-a.md`.
 - **Depth:** standard (agent-proposed, human accepted "yes", 2026-11-09)
 - **Entry point (altitude):** `general-objective`, i.e. epic planning (agent-proposed, human accepted "yes", 2026-11-09)
 - **Next contribution only the human can make (2026-11-12 close):** phase 2 challenge open: a reorder between a bowler's 1st and 2nd roll (Ann leaves 4 pins, Bob moved above her): who does the tablet call next? Also raised, not yet asked: does the human want to review the test cases (story acceptance criteria) before coding?
@@ -109,6 +109,12 @@ Taken from the completed Intent Map project "Bowling Lane Scoring" (`9734b3f5-3e
 - **Acceptance is defined by test cases (human, 2026-11-12):** "we'll make new tests cases from the use case and any other information that becomes relevant - that set of test cases defines acceptance." Rejected: the agent's list of known games as the proof, and keeping it (or the 94 game) as examples.
 - **Every roll counts (human, 2026-11-12, phase 2 challenge):** "every roll counts. Period." Challenge: a stray ball after the game (4a) starts and charges a new game. Ruling: discounting is "up to the manager to decide, out of scope for our project."
 - **No pin-count entry on the Tablet (human, 2026-11-12):** "the tablet has no input option for that". Goes in the Goal document as a limit (F2).
+
+### 2026-11-14
+
+- **Work runs as phases, each with its own Goal document building on the last (human, 2026-11-14):** phases address questions and risks in requirements, architecture, technology or business case, in stages. Code grows from phase to phase; throwaway code is stated when a phase needs it. The fourth-cut use case describes the total final system, "too much to build at once, since we have still to validate the architecture and user interface".
+- **Phase A scope (agent-proposed, human accepted "it looks good as you have it", 2026-11-14):** main success steps 1–4 with full scoring incl. 10th frame, rolls from the pinsetter harness, Reset from the LM app harness, web app in a tablet browser. Later phases: games charged and the count request, new game by choice, all extensions, surviving a reload. Use case: `docs/goal/use-case-phase-a.md`. Step 5 ("The Tablet shows the final scores and waits") agent-proposed, human "perfect". Still a guess: Phase A test games avoid the stuck 10th-frame endings (X X 3, 5 / 2).
+- **Session closed 2026-11-14.** Next: draft Phase A's Goal document from `use-case-phase-a.md`, the trial in/out list cut to Phase A, and the constraints above. Still open from phase 2: the reorder between a bowler's 1st and 2nd roll (out of Phase A, since reordering is later); whether the human reviews test cases before coding; the stuck-ending guess.
 
 ## Lessons from earlier projects
 
