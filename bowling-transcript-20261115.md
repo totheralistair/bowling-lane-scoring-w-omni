@@ -1,6 +1,6 @@
 # Conversation Transcript
 
-Session `59351191-1a1f-4c95-9967-4d0861291736` · last updated 2026-11-15 21:25 UTC
+Session `59351191-1a1f-4c95-9967-4d0861291736` · last updated 2026-11-15 21:30 UTC
 
 ### User · 18:52
 
@@ -1245,3 +1245,173 @@ wonderful, please update everything everywhere (github, transcripts, models, etc
 ### Claude · 21:25
 
 > _tool: Bash — Record today's map review in the decisions file and find today's session log_
+
+### Claude · 21:25
+
+> _tool: Bash — Write today's transcript into the project folder_
+
+### Claude · 21:25
+
+> _tool: Bash — Check the transcripts for private details before committing_
+
+### Claude · 21:25
+
+> _tool: Bash — Commit today's and yesterday's work_
+
+### Claude · 21:25
+
+> _tool: Bash — Push the commit to GitHub_
+
+### Claude · 21:25
+
+Everything from today and yesterday is saved and pushed to GitHub.
+
+- **GitHub:** one commit with all of it, pushed to `bowling-lane-scoring-w-omni`. Yesterday's last commit hadn't been pushed yet, so it went up too.
+- **Transcripts:** today's is `/Users/alistaircockburn/Desktop/OMNI/bowling-lane-scoring/bowling-transcript-20261115.md`, and yesterday's second session went in alongside it. Today's ends at your "update everything" request, so this reply isn't in it.
+- **Intent Map:** all seven items are locked in on the web page.
+- **Notes:** the map notes, the Goal decisions file and the new comparison table are up to date. The decisions file names the next step: drafting Phase A's Goal document.
+- **Where we stopped:** next time starts at drafting Phase A's Goal document.
+- **Memory:** three notes for next time: read the Goal decisions file and the latest transcript when resuming, call #4 "What needs to be known", and keep "must-have" until we get to feature lists.
+
+Two things I left alone because you haven't said yes yet:
+- Adding phases and hexagonal architecture to the Decision Map.
+- A feedback note to Tangi about the map summary.
+
+◆ OMNI · Goal document · next: add phases and hexagonal architecture to the Decision Map?
+
+### User · 21:26
+
+okay we are not totally done for the day, then - you'll need to add onto the transcript before we close again.... 
+
+two things: 1) your quesitons, 2) a note from Tangi
+
+### Claude · 21:26
+
+Understood. I'll re-export the transcript before we close.
+
+We'll take your two things in order, starting with my questions. The first: shall I add the two decisions to the Decision Map? They are "work runs in phases, each a mini-project with its own Goal document, review, build and lessons" and "hexagonal architecture and test-first".
+
+◆ OMNI · Decision Map · next: add phases and hexagonal architecture to the Decision Map?
+
+### User · 21:27
+
+yes
+
+### Claude · 21:27
+
+> _tool: Bash — Check how to enter a decision_
+
+### Claude · 21:27
+
+> _tool: Skill — decision-map_
+
+### User · 21:27
+
+_[skill loaded: decision-map]_
+
+### Claude · 21:27
+
+> _tool: Bash — Check the Decision Map for hexagonal architecture_
+
+### Claude · 21:27
+
+> _tool: Bash — Check the Decision Map for the phases decision_
+
+### Claude · 21:27
+
+> _tool: Write — /Users/alistaircockburn/Desktop/OMNI/bowling-lane-scoring/omni/decision-phases.json_
+
+### Claude · 21:27
+
+> _tool: Write — /Users/alistaircockburn/Desktop/OMNI/bowling-lane-scoring/omni/decision-hexagonal-test-first.json_
+
+### Claude · 21:27
+
+> _tool: Bash — Save the phases decision to the Decision Map_
+
+### Claude · 21:27
+
+> _tool: Bash — Save the hexagonal architecture decision to the Decision Map_
+
+### Claude · 21:27
+
+> _tool: Bash — Note in the decisions file that the Decision Map refused the entries_
+
+### Claude · 21:27
+
+The Decision Map didn't save either decision. It refused both with: "No usable default AI provider is configured for this workspace."
+
+That's a setting on your OMNI account that I can't change from here. Both entries are written and ready to send in `/Users/alistaircockburn/Desktop/OMNI/bowling-lane-scoring/omni/`, and the decisions file notes that they're waiting. It may be worth raising with Tangi.
+
+Your second thing was a note from Tangi. What does it say?
+
+◆ OMNI · Decision Map blocked: no AI provider on the account · next: the note from Tangi
+
+### User · 21:28
+
+okay - just keep those in the notes for when they become appropriate to save. 
+i have an .md file - can i drop it in here or how is best for you to get it
+
+### Claude · 21:28
+
+Either works. You can drag the file into this window, which pastes its path, or just tell me its name and I'll look for it in your project folder, Downloads and Desktop.
+
+◆ OMNI · note from Tangi · next: get the note from Tangi
+
+### User · 21:28
+
+tangi wrote
+
+### Claude · 21:28
+
+It looks like the note didn't come through: I only got "tangi wrote".
+
+Can you drag the .md file into this window, or tell me its file name?
+
+◆ OMNI · note from Tangi · next: get the note from Tangi
+
+### User · 21:29
+
+tangi wrote
+[11/15/26, 9:18:13 PM] ~ Tangi Vass: Download it and ask your agent to read it and apply the spirit of it
+[11/15/26, 9:18:37 PM] ~ Tangi Vass: Explaining it's not implemented yet
+[11/15/26, 9:18:52 PM] ~ Tangi Vass: It should be able to adapt
+/Users/alistaircockburn/Desktop/release-plan-vision.md
+
+### Claude · 21:29
+
+> _tool: Read — /Users/alistaircockburn/Desktop/release-plan-vision.md_
+
+### Claude · 21:29
+
+> _tool: Write — /Users/alistaircockburn/.claude/projects/-Users-alistaircockburn-Desktop-OMNI-bowling-lane-scoring/memory/release-plan-step.md_
+
+### Claude · 21:29
+
+> _tool: Edit — /Users/alistaircockburn/.claude/projects/-Users-alistaircockburn-Desktop-OMNI-bowling-lane-scoring/memory/MEMORY.md_
+
+### Claude · 21:29
+
+> _tool: Bash — Add the release plan step to the decisions file_
+
+### Claude · 21:29
+
+> _tool: Bash — Save the next step: the release plan_
+
+### Claude · 21:29
+
+I've read Tangi's note. It adds a **release plan** step between the Intent Map and the Goal documents. OMNI doesn't do it on its own yet, so I'll follow it by hand:
+
+- **One screen, no dates.** It lists the releases. For each one: who it's for and what value or learning it brings, the guess it tests, the risk it removes, and when it counts as done.
+- **Only the next release gets detail.** Later ones stay a few lines. Open points get parked with the release that needs them, instead of being chased now. That's aimed squarely at the "too broad, too deep" problem you hit.
+- **An optional throwaway try-out** to test the biggest risk cheaply before release 1, offered once.
+
+Your Phases A, B, C are a ready starting draft. So the next step is now that one-screen plan, written to `specs/release-plan/bowling-lane-scoring-release-plan.md`, and only then Phase A's Goal document. The plan and your notes are updated.
+
+Are your Phases A, B, C the releases in Tangi's sense, each with its own value, or steps inside one release?
+
+◆ OMNI · release plan · next: are Phases A, B, C the releases?
+
+### User · 21:30
+
+great - that's all for today - can you mark a note that next time we talk, you will "apply the spirit" of that file as we continue.

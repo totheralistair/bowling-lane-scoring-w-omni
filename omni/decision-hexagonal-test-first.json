@@ -1,0 +1,11 @@
+{
+  "operation_id": "bowling-decision-hexagonal-test-first-20261115",
+  "actor": {"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"},
+  "trigger": "terminal",
+  "provenance": [],
+  "choice": "The Bowling Lane Scoring tablet app is built with hexagonal architecture and a test-first sequence.",
+  "expectation": {"kind": "property", "content": "The app can't know what it is connected to: test harnesses can stand in for the pinsetter and the Lanes Manager app, and every behaviour is driven by a test written first. These are the human's constraints on the agents, not design left to them."},
+  "rationale": "\"we'll use hexagonal architecture and a test-first sequence, the app can't know what it is connected to, so it will be no problem to have the test setup play the role of the LM App\" (2026-11-12). Recorded in docs/goal/bowling-lane-scoring-goal-decisions.md (2026-11-12).",
+  "maker": {"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"},
+  "recipients": [{"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"}]
+}

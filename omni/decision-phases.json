@@ -1,0 +1,11 @@
+{
+  "operation_id": "bowling-decision-phases-20261115",
+  "actor": {"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"},
+  "trigger": "terminal",
+  "provenance": [],
+  "choice": "Bowling Lane Scoring runs as Phases A, B, C..., each a mini-project with its own Goal document, readiness review and build, closing with what was learned; each Goal document builds on the last.",
+  "expectation": {"kind": "property", "content": "Each phase addresses particular questions and risks in the requirements, architecture, technology or business case. Code grows from phase to phase; throwaway code is stated when a phase needs it. The next phase's Goal document starts from what the previous phase proved and lists only the new questions and risks. The Intent Map stays one map for the whole product."},
+  "rationale": "The full use case describes the total final system: \"too much to build at once, since we have still to validate the architecture and user interface\" (2026-11-14). Recorded in docs/goal/bowling-lane-scoring-goal-decisions.md (2026-11-14 and 2026-11-15).",
+  "maker": {"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"},
+  "recipients": [{"kind": "individual", "basis": "auth_user", "user_id": "6af9e5e6-f634-4f91-a44b-7d9216dfedd0"}]
+}

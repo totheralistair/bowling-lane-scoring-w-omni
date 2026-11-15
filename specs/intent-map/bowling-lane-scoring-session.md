@@ -303,3 +303,9 @@ The user asked to step through the recap one item at a time, in plain words. Lab
   - **#7 Chosen way trimmed (user, 2026-11-15):** "it seems to be that none of these belong in 7 at all. 7 only says what the chosen way is... surely everything else goes into other places where they fit better". Appetite, flow, no-gos, rabbit holes and screen notes moved to `docs/goal/lane-tablet-details.md` (out-of-date points marked there); the map now holds one sentence plus pointers. The edit put the entry back to draft. Asked 1: is the one sentence right? User: "yes". Review of #1–#7 complete. #6 (rewritten today) and #7 wait for a test of the idea (step 8) before lock-in.
   - **Test of the idea (2026-11-15), three tests, user's answers in the comparison entity:** (1) pinsetter not changed? "the pinsetter app has to be updated in all cases ... less than making it make the whole app ... building modifications" (new point 3.7); (2) tablet as one more screen? "shared viewing supports their group conversations" (added to 1.1); (3) biggest risk still the pinsetter change? "still is ... two groups ... project management needed to coordinate ... pretty normal ... Yes, still a risk, acknowledged." Chosen way locked in; comparison stays locked in. Map review closed. Next: Phase A Goal document. the product names under "Buy a full lane system" (not checked today).
 - 6 Comparison and 7 Chosen way: not yet reviewed.
+
+## Session close, 2026-11-15
+
+- Tangi's draft vision `~/Desktop/release-plan-vision.md` (DEV-974) received. User: "next time we talk, you will 'apply the spirit' of that file as we continue." Next: level-1 release plan, then Phase A's Goal document.
+- Asked 1: are Phases A, B, C the releases in Tangi's sense, each with its own value, or steps inside one release? (unanswered)
+- Decision Map entries for phases and hexagonal/test-first: user "yes"; refused by the service (no AI provider on the workspace); kept in `omni/` until they can be saved.
