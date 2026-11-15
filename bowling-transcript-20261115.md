@@ -1,6 +1,6 @@
 # Conversation Transcript
 
-Session `59351191-1a1f-4c95-9967-4d0861291736` · last updated 2026-11-15 21:30 UTC
+Session `59351191-1a1f-4c95-9967-4d0861291736` · last updated 2026-11-15 21:33 UTC
 
 ### User · 18:52
 
@@ -1415,3 +1415,71 @@ Are your Phases A, B, C the releases in Tangi's sense, each with its own value, 
 ### User · 21:30
 
 great - that's all for today - can you mark a note that next time we talk, you will "apply the spirit" of that file as we continue.
+
+### Claude · 21:30
+
+> _tool: Edit — /Users/alistaircockburn/.claude/projects/-Users-alistaircockburn-Desktop-OMNI-bowling-lane-scoring/memory/release-plan-step.md_
+
+### Claude · 21:30
+
+> _tool: Bash — Note the open question in your map notes and re-save today's transcript_
+
+### Claude · 21:30
+
+> _tool: Bash — Commit the close-of-day updates and push to GitHub_
+
+### Claude · 21:30
+
+I've noted it: next time we talk, I'll re-read Tangi's file first and apply its spirit as we go.
+
+Everything is saved and pushed to GitHub, including today's re-saved transcript.
+
+Next time starts with the one-screen release plan, then Phase A's Goal document. The open question waiting for you: are Phases A, B, C the releases, or steps inside one release?
+
+◆ OMNI · release plan · next: are Phases A, B, C the releases?
+
+### User · 21:31
+
+the file will be in a different place - shall i put it in the bowling project directory?
+
+### Claude · 21:31
+
+Yes, the project folder is the right place, and I can make the copy myself.
+
+One thing to check first: this folder goes to GitHub with each "update everything". Tangi's file is an internal OMNI draft, so I'd keep it out of GitHub unless you'd rather share it there.
+
+Shall I copy it to `docs/omni-feedback/release-plan-vision.md` and keep it out of GitHub?
+
+◆ OMNI · release plan · next: copy Tangi's file into the project, kept out of GitHub?
+
+### User · 21:31
+
+do that
+
+### Claude · 21:31
+
+> _tool: Bash — Copy Tangi's file into the project and check the ignore list_
+
+### Claude · 21:31
+
+> _tool: Bash — Keep the copy out of GitHub and confirm it is ignored_
+
+### Claude · 21:31
+
+> _tool: Bash — Point my note at the project copy_
+
+### Claude · 21:31
+
+> _tool: Bash — Commit the ignore entry and the updated pointer, then push_
+
+### Claude · 21:31
+
+I've copied Tangi's file to `/Users/alistaircockburn/Desktop/OMNI/bowling-lane-scoring/docs/omni-feedback/release-plan-vision.md`, and it's set to stay out of GitHub. My notes and your decisions file now point to that copy, so you can move or delete the one on your Desktop.
+
+This last exchange isn't in today's transcript. If we talk more tonight, I'll re-save it before we close.
+
+◆ OMNI · release plan · next: are Phases A, B, C the releases?
+
+### User · 21:33
+
+closing down - please save everything
