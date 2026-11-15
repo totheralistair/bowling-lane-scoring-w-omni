@@ -5,3 +5,5 @@ dist/
 .DS_Store
 .omni-ee/*.lock
 .omni-ee/*.lock.owner.json
+# Tangi's internal OMNI draft (DEV-974), kept local
+docs/omni-feedback/release-plan-vision.md
