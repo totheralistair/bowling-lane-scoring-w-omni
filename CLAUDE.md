@@ -8,6 +8,7 @@ These apply in every project.
 - **Plain language.** Avoid jargon. Explain things plainly.
 - **Table of contents.** Any document you write for me with more than a few sections gets a table of contents at the front. Hyperlink each entry to its section wherever the format allows.
 - **Standing questions.** At the start of any project, and again at each stage, ask (one at a time): "What did previous projects teach us here: what should we carry forward, and what should we fix?" and "How will we hear from the people using it?" Record what to keep and what to fix separately, with pointers to the old work. The answers often turn out to be stakeholder interests, so they usually land in the motivation map (`alistair-skill-motivation-map` skill).
+- **Problems name problems.** A Problem's name states today's problem, never a solution, a rule of it, or a benefit. Test: is it true before anything is built? (Example: "One bowler is stuck writing the score", not "Score kept for everyone".)
 - **Precision.** Early in any piece of work, keep to low precision: scan forward into details only to spot problems and opportunities, not to settle them. Load the `alistair-skill-precision` skill.
 
 ## Session transcripts
