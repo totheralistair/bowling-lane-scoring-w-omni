@@ -146,3 +146,8 @@ Taken from the completed Intent Map project "Bowling Lane Scoring" (`9734b3f5-3e
 - Unclaimed: the agent's proposed Must/Should/Could/Won't scope list for the trial (proposed 2026-11-09).
 
 - Unclaimed: "feels invisible" as an app-wide principle.
+
+### 2026-12-07
+
+- **Shortest path to code (human, 2026-12-07):** asked "what's the shortest path to seeing the code you generate?", chose "path 2": OMNI's agents build Phase A from a short brief (`docs/goal/phase-a-brief.md`) instead of a full Goal document. Release plan cut to one line for now: Phase A first, B and C later; the rest parked.
+- **10th-frame clearing roll is in Phase A (human, 2026-12-07):** "10th frame scoring is normal bowling rules... the bowler just bowls any final roll to close the pinsetter's dangling second roll, the tablet app might say 'bowl 1 more roll to close the frame for the pinsetter and I won't score it' but nothing fancier than that". Replaces the guess that Phase A test games avoid those endings.

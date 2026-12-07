@@ -27,4 +27,4 @@ None in Phase A.
 
 ## Notes
 
-- Phase A test games avoid the stuck 10th-frame endings (X X 3, 5 / 2), since the clearing roll (3a) comes later. (my guess)
+- ~~Phase A test games avoid the stuck 10th-frame endings (X X 3, 5 / 2), since the clearing roll (3a) comes later. (my guess)~~ Replaced 2026-12-07, Alistair: "10th frame scoring is normal bowling rules... the bowler just bowls any final roll to close the pinsetter's dangling second roll, the tablet app might say 'bowl 1 more roll to close the frame for the pinsetter and I won't score it' but nothing fancier than that". So the clearing roll (3a) is in Phase A, in that simple form.
