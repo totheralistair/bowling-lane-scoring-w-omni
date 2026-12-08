@@ -1,6 +1,6 @@
 # Conversation Transcript
 
-Session `640955f8-c8a6-4283-9984-7f6eee1e29fe` · last updated 2026-12-07 19:35 UTC
+Session `640955f8-c8a6-4283-9984-7f6eee1e29fe` · last updated 2026-12-08 17:12 UTC
 
 ### User · 18:32
 
@@ -696,3 +696,503 @@ if you haven't, can you please create and update the transcript of this session 
 ### Claude · 19:35
 
 > _tool: Bash — Update today's transcript and check how Tangi gets project files_
+
+### Claude · 19:35
+
+> _tool: Bash — Save the transcript and push it to GitHub for Tangi_
+
+### Claude · 19:36
+
+I've updated today's transcript and pushed it to GitHub, so Tangi can read it there. It's `bowling-transcript-20261207.md` in the bowling-lane-scoring-w-omni repository, next to the Nov 15 one. Today's notes went with it: the brief, and the decisions I made on the agents' questions.
+
+Meanwhile the agents finished their first piece of work, the first user stories. They're carrying on with the next ones.
+
+I'll update the transcript again when you're back, since it only covers the session up to now.
+
+◆ OMNI · agents coding Phase A · next: summary and how to open the app when you return
+
+### User · 19:37
+
+<task-notification>
+<task-id>bmpnr0iqq</task-id>
+<summary>Monitor event: "Phase A run: pauses for you, merges, blocks and errors"</summary>
+<event>time=2026-12-07T19:37:46Z level=INFO msg="Successfully merged task" task_id=ep-1-uw-2r</event>
+</task-notification>
+
+### Claude · 19:37
+
+The agents finished a second piece of planning work (user stories, set 2). They haven't written any app code yet.
+
+◆ OMNI · agents coding Phase A · next: summary and how to open the app when you return
+
+### User · 19:41
+
+<task-notification>
+<task-id>bmpnr0iqq</task-id>
+<summary>Monitor event: "Phase A run: pauses for you, merges, blocks and errors"</summary>
+<event>time=2026-12-07T19:41:24Z level=INFO msg="Successfully merged task" task_id=ep-1-uw-3</event>
+</task-notification>
+
+### Claude · 19:41
+
+The agents finished a third piece of planning work (user stories, set 3). Still no app code yet.
+
+◆ OMNI · agents coding Phase A · next: summary and how to open the app when you return
+
+### User · 19:45
+
+i just got a funny note saying agents were denie write privilege on my computer, but I couldn't see where - do you see any problem in writing files>
+
+### Claude · 19:45
+
+> _tool: Bash — Look for write-permission errors in the agents' logs_
+
+### Claude · 19:45
+
+> _tool: Bash — Search agent logs for denied or blocked actions_
+
+### Claude · 19:45
+
+> _tool: Bash — List the latest agent logs and any that mention permissions_
+
+### Claude · 19:45
+
+> _tool: Bash — Read the permission messages in the latest agent logs_
+
+### Claude · 19:45
+
+> _tool: Bash — Extract the permission messages from each agent log_
+
+### Claude · 19:46
+
+> _tool: Bash — Check the agents are still writing and their task states_
+
+### Claude · 19:46
+
+I don't see any problem with writing files. None of the agents' logs show a write that was refused, and work is moving: three pieces have been reviewed and saved, and the design agent was writing at 2:46, a moment ago.
+
+The note was probably a Mac pop-up asking whether a program may use files in your Desktop folder, because your project lives on the Desktop. If it comes back, click **Allow**. If you clicked Don't Allow, you can change it in System Settings → Privacy & Security → Files and Folders, by turning Desktop Folder on for Terminal (or for whichever program is named).
+
+Was the note a Mac pop-up, or a message in this window?
+
+◆ OMNI · agents designing Phase A · next: was the note a Mac pop-up or in this window?
+
+### User · 19:51
+
+<task-notification>
+<task-id>bmpnr0iqq</task-id>
+<summary>Monitor event: "Phase A run: pauses for you, merges, blocks and errors"</summary>
+<event>time=2026-12-07T19:37:46Z level=INFO msg="Successfully merged task" task_id=ep-1-uw-2r</event>
+</task-notification>
+
+### Claude · 19:51
+
+No change. That alert repeats a piece of work that was already saved earlier.
+
+◆ OMNI · agents designing Phase A · next: was the note a Mac pop-up or in this window?
+
+### User · 19:57
+
+<task-notification>
+<task-id>bmpnr0iqq</task-id>
+<summary>Monitor event: "Phase A run: pauses for you, merges, blocks and errors"</summary>
+<event>time=2026-12-07T19:37:46Z level=INFO msg="Successfully merged task" task_id=ep-1-uw-2r</event>
+</task-notification>
+
+### Claude · 19:57
+
+> _tool: TaskStop_
+
+### Claude · 19:58
+
+> _tool: Monitor — Phase A run: new merges, pauses, blocks and errors (no repeats)_
+
+### Claude · 19:58
+
+My watch was repeating old alerts; I've fixed it so it only reports new events.
+
+◆ OMNI · agents designing Phase A · next: was the note a Mac pop-up or in this window?
+
+### User · 19:58
+
+<task-notification>
+<task-id>bc5r940b6</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks and errors (no repeats)"</summary>
+<event>System paused, waiting for resume" pause_reason="[CHECKPOINT] Transition gate pending - run \"omni-ee resume\" to create downstream tasks"</event>
+</task-notification>
+
+### Claude · 19:58
+
+> _tool: Bash — Check whether the run is paused again_
+
+### Claude · 19:58
+
+No change. That alert is the old pause from before I let the run continue; the agents are still working.
+
+◆ OMNI · agents designing Phase A · next: was the note a Mac pop-up or in this window?
+
+### User · 20:04
+
+<task-notification>
+<task-id>bc5r940b6</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks and errors (no repeats)"</summary>
+<event>level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=architect-1 message="API Error: Usage credits ran out before the response was finished."
+level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=orchestrator-1 message="You've hit your 5-hour limit · resets 6:30pm (America/New_York) · out of usage credits"</event>
+</task-notification>
+
+### Claude · 20:04
+
+The agents have stopped: your Claude account reached its usage limit. The message says it resets at **6:30pm** your time, about 3½ hours from now. My replies come out of the same account, so I may go quiet before then too.
+
+Nothing is lost. The planning that passed review is saved, and the design agent's unfinished work sits in its own copy, ready to pick up again. The helper that restarts agents is still running in this window, so once the limit resets after 6:30, the agents should start again by themselves, as long as this window stays open and the Mac stays awake (which it does now).
+
+If you'd rather not wait, more usage can be added to your Claude plan in your Claude account settings, but that's your call. Otherwise there's nothing for you to do.
+
+◆ OMNI · agents paused until your usage resets (6:30pm) · next: agents restart on their own after 6:30pm
+
+### User · 20:04
+
+<task-notification>
+<task-id>bc5r940b6</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks and errors (no repeats)"</summary>
+<event>level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=code-planner-1 message="You've hit your 5-hour limit · resets 6:30pm (America/New_York) · out of usage credits"</event>
+</task-notification>
+
+### User · 20:04
+
+[Usage limit reached; a short grace allowance remains, then this turn is cut off without warning. Judge what's left: if it's genuinely only a few steps, finish it properly, then stop and say so without extra polishing. Otherwise don't attempt it all: finish the piece in hand and at most two more like it, then stop. The allowance also pays for any subagents you have running: they don't get this message and will keep going, so it's up to you how to handle them. Either way, end by telling the user their usage limit was reached, what's done and what's left.]
+
+### Claude · 20:04
+
+You've hit your 5-hour limit · resets 6:30pm (America/New_York)
+
+### User · 20:28
+
+<task-notification>
+<task-id>bc5r940b6</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks and errors (no repeats)"</summary>
+<event>[Monitor expired after 30m with 3 events delivered. Re-arm it if you still need the watch.]</event>
+</task-notification>
+
+### Claude · 20:28
+
+You've hit your 5-hour limit · resets 6:30pm (America/New_York)
+
+### User · 23:31
+
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+
+### User · 23:31
+
+[Earlier usage-limit notes no longer apply. Continue working normally. Don't mention this to the user.]
+
+### Claude · 23:31
+
+> _tool: Bash — Check whether the agents restarted after the usage reset_
+
+### Claude · 23:31
+
+> _tool: Monitor — Phase A run: new merges, pauses, blocks and errors (no repeats)_
+
+### Claude · 23:31
+
+Your usage reset at 6:30, and the agents are allowed to start again. They pick up where they stopped: the design, and the coding plan. I'm watching again and will report when code lands or something gets stuck.
+
+◆ OMNI · agents designing Phase A · next: I report when the first code lands
+
+### User · 00:01
+
+<task-notification>
+<task-id>bn2x5bjnb</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks and errors (no repeats)"</summary>
+<event>[Monitor expired after 30m with no events delivered. Re-arm it if you still need the watch — and widen the filter if silence was unexpected.]</event>
+</task-notification>
+
+### Claude · 00:01
+
+> _tool: Bash — Check whether the agents are working after 30 quiet minutes_
+
+### Claude · 00:01
+
+> _tool: Bash — Look at the stale out-of-usage marker blocking the other agents_
+
+### Claude · 00:01
+
+> _tool: Bash — Clear the expired out-of-usage marker and restart the idle agents_
+
+### Claude · 00:01
+
+> _tool: Monitor — Phase A run: new merges, pauses, blocks, errors and alerts_
+
+### Claude · 00:01
+
+After your usage reset, only the design agent had come back. OMNI was still treating your account as out of usage because of a leftover marker file, so the others stayed idle. I set that file aside under a new name, and the lead, coding-plan and design-review agents are working again. My watch now also catches OMNI's own alerts, so a stall like this one gets reported.
+
+◆ OMNI · agents designing Phase A · next: I report when the first code lands
+
+### User · 00:03
+
+<task-notification>
+<task-id>bpv9bae7e</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[2026-12-08T00:02:33Z] 🚨 PROVIDER QUOTA RECOVERED — claude: provider answered architect-1's recovery probe; the quota block detected at an unknown time is lifted and spawns are allowed</event>
+</task-notification>
+
+### Claude · 00:03
+
+OMNI now confirms your account has usage again, so it can start more agents as the work needs them.
+
+◆ OMNI · agents designing Phase A · next: I report when the first code lands
+
+### User · 00:12
+
+<task-notification>
+<task-id>bpv9bae7e</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=code-planner-1 message="You've hit your 5-hour limit · resets 11:30pm (America/New_York) · out of usage credits"
+level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=orchestrator-1 message="You've hit your 5-hour limit · resets 11:30pm (America/New_York) · out of usage credits"
+[2026-12-08T00:12:18Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 11:30pm (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T04:31:00Z)
+[2026-12-08T00:12:19Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 11:30pm (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T04:31:00Z)
+[2026-12-08T00:12:27Z] 🚨 NO USABLE PROVIDER: code-planner: 1 claimable task(s) (ep-1-arm-ar-2-cp-0) and no usable provider: --cli claude is quota-exhausted until 2026-12-08T04:31:00Z; auto repair starts agents after that; to staff earlier, change the role's CLI in models.yaml or start one with `omni</event>
+</task-notification>
+
+### Claude · 00:12
+
+Your Claude usage ran out again after about 40 minutes of work. The new reset time is **11:30pm**, and the agents are paused until then. The helper in this window should restart them after that. I'll go quiet too, since I run on the same account.
+
+Progress so far: the plan and user stories are reviewed and saved, and the design is close; the design reviewer has picked it up. No app code yet.
+
+The cause is that several agents run at once on Opus, the most expensive model, and each one spends a lot. When you're back, one option to look at is moving some agents (for example the reviewers and the planners) to a cheaper model, or running fewer at a time. I haven't changed anything.
+
+◆ OMNI · agents paused until your usage resets (11:30pm) · next: agents restart on their own after 11:30pm
+
+### User · 00:14
+
+<task-notification>
+<task-id>bpv9bae7e</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[2026-12-08T00:13:37Z] 🚨 ORCHESTRATOR MISSING: no live orchestrator agent while goal is IN_PROGRESS (absent since 2026-12-08T00:12:27Z); planning, blocked-task assessment and checkpoints are not being handled; auto-repair is enabled — if no orchestrator returns, start one with `omni-ee agent orchest
+[2026-12-08T00:13:37Z] 🚨 NO USABLE PROVIDER: orchestrator: no live orchestrator while goal is IN_PROGRESS and no usable provider: --cli claude is quota-exhausted until 2026-12-08T04:31:00Z; auto repair starts agents after that; to staff earlier, change the role's CLI in models.yaml or start one with</event>
+</task-notification>
+
+### Claude · 00:14
+
+You've hit your 5-hour limit · resets 11:30pm (America/New_York)
+
+### User · 00:31
+
+<task-notification>
+<task-id>bpv9bae7e</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[Monitor expired after 30m with 3 events delivered. Re-arm it if you still need the watch.]</event>
+</task-notification>
+
+### Claude · 00:31
+
+You've hit your 5-hour limit · resets 11:30pm (America/New_York)
+
+### User · 04:30
+
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+
+### Claude · 04:30
+
+> _tool: Bash — Check whether the agents restarted after this reset_
+
+### Claude · 04:30
+
+> _tool: Bash — After the usage reset, clear the expired marker and restart idle agents_
+
+### Claude · 04:32
+
+> _tool: Bash — Check which agents are now working_
+
+### Claude · 04:32
+
+> _tool: Bash — Check which agents are now working_
+
+### Claude · 04:32
+
+> _tool: Monitor — Phase A run: new merges, pauses, blocks, errors and alerts_
+
+### Claude · 04:32
+
+Your usage reset at 11:30pm and the agents are working again: the lead agent and the coding planner. The design passed review in the last stretch before the limit. The coding plan is now being written, and coding comes after it. I'm still watching.
+
+◆ OMNI · agents planning the code for Phase A · next: I report when the first code lands
+
+### User · 04:37
+
+<task-notification>
+<task-id>b94ri4mzf</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[2026-12-08T04:37:32Z] 🚨 PROVIDER QUOTA RECOVERED — claude: provider answered code-planner-1's recovery probe; the quota block detected at an unknown time is lifted and spawns are allowed</event>
+</task-notification>
+
+### Claude · 04:37
+
+OMNI confirms your account has usage again, so it can start more agents as the work needs them.
+
+◆ OMNI · agents planning the code for Phase A · next: I report when the first code lands
+
+### User · 04:45
+
+<task-notification>
+<task-id>b94ri4mzf</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=coder-1 message="You've hit your 5-hour limit · resets 4:30am (America/New_York) · out of usage credits"
+[2026-12-08T04:45:00Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 4:30am (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T09:31:00Z)
+[2026-12-08T04:45:07Z] 🚨 NO USABLE PROVIDER: coder: 1 claimable task(s) (ep-1-arm-ar-1-cp-0-code-1) and no usable provider: --cli claude is quota-exhausted until 2026-12-08T09:31:00Z; auto repair starts agents after that; to staff earlier, change the role's CLI in models.yaml or start one with `omni</event>
+</task-notification>
+
+### Claude · 04:45
+
+You've hit your 5-hour limit · resets 4:30am (America/New_York)
+
+### User · 05:02
+
+<task-notification>
+<task-id>b94ri4mzf</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[Monitor expired after 30m with 2 events delivered. Re-arm it if you still need the watch.]</event>
+</task-notification>
+
+### Claude · 05:02
+
+You've hit your 5-hour limit · resets 4:30am (America/New_York)
+
+### User · 09:30
+
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+
+### Claude · 09:31
+
+> _tool: Bash — After the usage reset, clear the expired marker and restart idle agents_
+
+### Claude · 09:32
+
+> _tool: Bash — See which agents are working and what code has landed_
+
+### Claude · 09:32
+
+> _tool: Monitor — Phase A run: new merges, pauses, blocks, errors and alerts_
+
+### Claude · 09:32
+
+The first code is in. Two pieces have passed review and been saved on the `integration` branch, in a new `tablet/` folder in the TypeScript project:
+- **Scoring rules** (`tablet/src/scoring/`): scores one bowler's game from the pinsetter's reports, with strikes, spares and the 10th frame, and tests for each.
+- **The game at the lane** (`tablet/src/lane/`): entering players, whose turn and which roll, and receiving rolls from the pinsetter.
+
+There's no screen to open yet. The coder is now working on the next piece, from plans already written: the group playing on the tablet, Reset by the manager or by hand, and the test games scored by hand. The run is going again after this morning's 4:30am usage reset, and I'm still watching.
+
+◆ OMNI · agents coding Phase A · next: I report when there's a screen to open
+
+### User · 09:34
+
+<task-notification>
+<task-id>b4mhsey1a</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[2026-12-08T09:33:51Z] 🚨 PROVIDER QUOTA RECOVERED — claude: provider answered coder-1's recovery probe; the quota block detected at an unknown time is lifted and spawns are allowed</event>
+</task-notification>
+
+### Claude · 09:34
+
+OMNI confirms your account has usage again, so it can start more agents as the work needs them.
+
+◆ OMNI · agents coding Phase A · next: I report when there's a screen to open
+
+### User · 09:45
+
+<task-notification>
+<task-id>b4mhsey1a</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[2026-12-08T09:44:57Z] 🚨 ORCHESTRATOR MISSING: no live orchestrator agent while goal is IN_PROGRESS (absent since 2026-12-08T09:43:57Z); planning, blocked-task assessment and checkpoints are not being handled; auto-repair is enabled — if no orchestrator returns, start one with `omni-ee agent orchest</event>
+</task-notification>
+
+### Claude · 09:45
+
+> _tool: Bash — Restart the lead agent if it is still missing_
+
+### Claude · 09:45
+
+The lead agent had stopped while idle, and OMNI has already restarted it. The coder is still working.
+
+◆ OMNI · agents coding Phase A · next: I report when there's a screen to open
+
+### User · 09:47
+
+<task-notification>
+<task-id>b4mhsey1a</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=integration-analyst-1 message="You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits"
+level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=integration-analyst-2 message="You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits"
+level=ERROR msg="Provider quota exhausted, terminating" provider=claude agent_id=integration-analyst-3 message="You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits"
+[2026-12-08T09:46:57Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T14:31:00Z)
+[2026-12-08T09:46:57Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T14:31:00Z)
+[2026-12-08T09:46:58Z] 🚨 PROVIDER QUOTA EXHAUSTED — claude: You've hit your 5-hour limit · resets 9:30am (America/New_York) · out of usage credits (spawns blocked until 2026-12-08T14:31:00Z)
+[2026-12-08T09:47:07Z] 🚨 NO USABLE PROVIDER: integration-analyst: 3 claimable task(s) (integration-slice-ep-1-arm-ar-1-cp-0, integration-slice-ep-1-arm-ar-2-cp-0, integration-slice-ep-1-arm-ar-3-cp-0) and no usable provider: --cli claude is quota-exhausted until 2026-12-08T14:31:00Z; auto repair sta</event>
+</task-notification>
+
+### Claude · 09:47
+
+You've hit your 5-hour limit · resets 9:30am (America/New_York)
+
+### User · 14:03
+
+<task-notification>
+<task-id>b4mhsey1a</task-id>
+<summary>Monitor event: "Phase A run: new merges, pauses, blocks, errors and alerts"</summary>
+<event>[Monitor expired after 30m with 3 events delivered. Re-arm it if you still need the watch.]</event>
+</task-notification>
+
+### Claude · 14:03
+
+You've hit your 5-hour limit · resets 9:30am (America/New_York)
+
+### User · 14:03
+
+please pause the work, save all the state so we can continue later, update the transcript file and close down for the day
+
+### Claude · 14:03
+
+You've hit your 5-hour limit · resets 9:30am (America/New_York)
+
+### User · 17:12
+
+❯ please pause the work, save all the state so we can continue later, update the transcript file and close down for the day
+
+### Claude · 17:12
+
+> _tool: Bash — See how to stop the run cleanly_
+
+### Claude · 17:12
+
+> _tool: Bash — Stop the agents cleanly for the day_
+
+### Claude · 17:12
+
+> _tool: Bash — Check the run's state before closing down_
+
+### Claude · 17:12
+
+> _tool: Bash — Check whether Phase A is finished and how to open the app_
+
+### Claude · 17:12
+
+> _tool: Bash — Save where we stopped_
+
+### Claude · 17:12
+
+> _tool: Bash — Note today's run outcome in your goal notes_
+
+### Claude · 17:12
+
+Now saving my notes and the transcript.
+
+### Claude · 17:12
+
+> _tool: Write — /Users/alistaircockburn/.claude/projects/-Users-alistaircockburn-Desktop-OMNI-bowling-lane-scoring/memory/phase-a-run-resume.md_
+
+### Claude · 17:12
+
+> _tool: Bash — Update the transcript, save notes, and push for Tangi_
